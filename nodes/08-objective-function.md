@@ -1,11 +1,11 @@
-# 07 — Objective Function
+# 08 — Objective Function
 
 ## Prereqs
 - `05 feasible-region`
 - Evaluating algebraic expressions (external prereq)
 
 ## Enables
-- `08 optimize-lp`
+- `09 optimize-lp`
 
 ## Sources
 - Khan Academy: "Linear programming intro"

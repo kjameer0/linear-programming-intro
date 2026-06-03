@@ -1,15 +1,15 @@
-# 08 — Optimize a Linear Program (Schema Peak)
+# 09 — Optimize a Linear Program (Schema Peak)
 
 ## Prereqs
-- `06 corner-points`
-- `07 objective-function`
+- `07 corner-points`
+- `08 objective-function`
 
 ## Enables
 - (module goal — nothing downstream in this module)
 
 ## Sources
 - Khan Academy: "Linear programming" (word problems)
-- AoPS Vol 1: Inequalities chapter (harder problems for the constraints setup)
+- Khan Academy: "Linear programming word problems" (search for the practice exercises)
 
 ## Key idea — the full algorithm
 

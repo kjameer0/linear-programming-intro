@@ -1,10 +1,11 @@
 module: linear-programming-intro
-goal_node: 08-optimize-lp
+goal_node: 09-optimize-lp
 created_on: 2026-06-02
 learner_state: |
   Early Algebra 1. Has done 2–3 problems checking whether a point satisfies
   multiple simultaneous inequalities. Has not yet graphed an inequality on the
-  coordinate plane. Familiar with Cartesian coordinates and plotting points.
+  coordinate plane. Has not yet done 2x2 systems of equations.
+  Familiar with Cartesian coordinates and plotting points.
   AoPS Vol 1 is the primary text; has not yet reached the inequalities chapter.
 
 nodes:
@@ -54,7 +55,7 @@ nodes:
 
   - id: 05-feasible-region
     prereqs: [04-graphing-half-plane]
-    enables: [06-corner-points, 07-objective-function]
+    enables: [07-corner-points, 08-objective-function]
     tier: mixed
     fluency_spec:
       topic: "graphing a system of 2–3 linear inequalities and identifying the feasible region (the overlap); checking a point is in the region"
@@ -63,9 +64,20 @@ nodes:
     schema_exercises: 3
     metacog: [explanation, transfer, connection]
 
-  - id: 06-corner-points
-    prereqs: [05-feasible-region]
-    enables: [08-optimize-lp]
+  - id: 06-solving-systems-2x2
+    prereqs: []
+    enables: [07-corner-points]
+    tier: fluency-heavy
+    fluency_spec:
+      topic: "solving a system of two linear equations in two unknowns using substitution and elimination; identifying no-solution (parallel) cases"
+      count: 8
+      difficulty: algebra-1
+    schema_exercises: 3
+    metacog: [explanation, transfer, connection]
+
+  - id: 07-corner-points
+    prereqs: [05-feasible-region, 06-solving-systems-2x2]
+    enables: [09-optimize-lp]
     tier: mixed
     fluency_spec:
       topic: "finding the vertices (corner points) of a feasible region by solving pairs of boundary equations as a system of two equations"
@@ -74,9 +86,9 @@ nodes:
     schema_exercises: 3
     metacog: [explanation, transfer, connection]
 
-  - id: 07-objective-function
+  - id: 08-objective-function
     prereqs: [05-feasible-region]
-    enables: [08-optimize-lp]
+    enables: [09-optimize-lp]
     tier: fluency-heavy
     fluency_spec:
       topic: "evaluating a linear objective function f = ax + by at a given point; identifying what maximize/minimize means in a word-problem context"
@@ -85,8 +97,8 @@ nodes:
     schema_exercises: 2
     metacog: [explanation, transfer, connection]
 
-  - id: 08-optimize-lp
-    prereqs: [06-corner-points, 07-objective-function]
+  - id: 09-optimize-lp
+    prereqs: [07-corner-points, 08-objective-function]
     enables: []
     tier: schema-heavy
     fluency_spec: null

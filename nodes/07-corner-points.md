@@ -1,11 +1,11 @@
-# 06 — Corner Points
+# 07 — Corner Points
 
 ## Prereqs
 - `05 feasible-region`
-- Solving a system of two linear equations (external prereq)
+- `06 solving-systems-2x2`
 
 ## Enables
-- `08 optimize-lp`
+- `09 optimize-lp`
 
 ## Sources
 - Khan Academy: "Linear programming — corner point theorem"
