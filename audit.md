@@ -27,20 +27,20 @@ All DAG integrity and plan.yaml checks pass. One structural error (missing 2×2 
 
 ## DAG integrity — PASSED
 
-- All 9 nodes in plan.yaml have corresponding `nodes/NN-<slug>.md` files ✓
-- All prereq/enables references resolve to existing node IDs ✓
-- DAG is acyclic ✓
-- Goal node `09-optimize-lp` is reachable from entry nodes (01, 02, 06) ✓
-- No orphans ✓
+- All 9 nodes in plan.yaml have corresponding `nodes/NN-<slug>.md` files (yes)
+- All prereq/enables references resolve to existing node IDs (yes)
+- DAG is acyclic (yes)
+- Goal node `09-optimize-lp` is reachable from entry nodes (01, 02, 06) (yes)
+- No orphans (yes)
 
 ## plan.yaml integrity — PASSED
 
-- All required top-level keys present ✓
-- All nodes have id, prereqs, enables, tier, metacog ✓
-- All fluency_specs have topic, count, difficulty (node 09 correctly null) ✓
-- All tier values valid ✓
-- All metacog arrays include [explanation, transfer, connection] ✓
+- All required top-level keys present (yes)
+- All nodes have id, prereqs, enables, tier, metacog (yes)
+- All fluency_specs have topic, count, difficulty (node 09 correctly null) (yes)
+- All tier values valid (yes)
+- All metacog arrays include [explanation, transfer, connection] (yes)
 
 ## Node content — PASSED
 
-- All 9 nodes have Prereqs, Enables, Sources, Fluency exercises (≥3 or fluency-light), Schema-building (≥2), Metacog with all three types ✓
+- All 9 nodes have Prereqs, Enables, Sources, Fluency exercises (>=\3 or fluency-light), Schema-building (>=\2), Metacog with all three types (yes)
