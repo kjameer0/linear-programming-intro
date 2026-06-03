@@ -1,0 +1,107 @@
+module: linear-programming-intro
+goal_node: 08-optimize-lp
+created_on: 2026-06-02
+learner_state: |
+  Early Algebra 1. Has done 2–3 problems checking whether a point satisfies
+  multiple simultaneous inequalities. Has not yet graphed an inequality on the
+  coordinate plane. Familiar with Cartesian coordinates and plotting points.
+  AoPS Vol 1 is the primary text; has not yet reached the inequalities chapter.
+
+nodes:
+  - id: 01-graphing-a-line
+    prereqs: []
+    enables: [04-graphing-half-plane]
+    tier: fluency-heavy
+    fluency_spec:
+      topic: "graphing y = mx + b on a coordinate plane; identifying slope and y-intercept; rewriting ax + by = c into slope-intercept form"
+      count: 8
+      difficulty: pre-algebra
+    schema_exercises: 2
+    metacog: [explanation, transfer, connection]
+
+  - id: 02-linear-inequality-one-var
+    prereqs: []
+    enables: [03-linear-inequality-two-var]
+    tier: fluency-heavy
+    fluency_spec:
+      topic: "solving and graphing one-variable linear inequalities on a number line; flipping the inequality sign when multiplying/dividing by a negative"
+      count: 8
+      difficulty: pre-algebra
+    schema_exercises: 2
+    metacog: [explanation, transfer, connection]
+
+  - id: 03-linear-inequality-two-var
+    prereqs: [02-linear-inequality-one-var]
+    enables: [04-graphing-half-plane]
+    tier: fluency-heavy
+    fluency_spec:
+      topic: "testing whether a point (x, y) satisfies ax + by <= c or ax + by >= c; writing the inequality for a given constraint in words"
+      count: 8
+      difficulty: pre-algebra
+    schema_exercises: 2
+    metacog: [explanation, transfer, connection]
+
+  - id: 04-graphing-half-plane
+    prereqs: [01-graphing-a-line, 03-linear-inequality-two-var]
+    enables: [05-feasible-region]
+    tier: mixed
+    fluency_spec:
+      topic: "graphing a single two-variable linear inequality as a shaded half-plane; choosing solid vs dashed boundary; using a test point to confirm the correct side"
+      count: 6
+      difficulty: algebra-1
+    schema_exercises: 3
+    metacog: [explanation, transfer, connection]
+
+  - id: 05-feasible-region
+    prereqs: [04-graphing-half-plane]
+    enables: [06-corner-points, 07-objective-function]
+    tier: mixed
+    fluency_spec:
+      topic: "graphing a system of 2–3 linear inequalities and identifying the feasible region (the overlap); checking a point is in the region"
+      count: 6
+      difficulty: algebra-1
+    schema_exercises: 3
+    metacog: [explanation, transfer, connection]
+
+  - id: 06-corner-points
+    prereqs: [05-feasible-region]
+    enables: [08-optimize-lp]
+    tier: mixed
+    fluency_spec:
+      topic: "finding the vertices (corner points) of a feasible region by solving pairs of boundary equations as a system of two equations"
+      count: 6
+      difficulty: algebra-1
+    schema_exercises: 3
+    metacog: [explanation, transfer, connection]
+
+  - id: 07-objective-function
+    prereqs: [05-feasible-region]
+    enables: [08-optimize-lp]
+    tier: fluency-heavy
+    fluency_spec:
+      topic: "evaluating a linear objective function f = ax + by at a given point; identifying what maximize/minimize means in a word-problem context"
+      count: 6
+      difficulty: algebra-1
+    schema_exercises: 2
+    metacog: [explanation, transfer, connection]
+
+  - id: 08-optimize-lp
+    prereqs: [06-corner-points, 07-objective-function]
+    enables: []
+    tier: schema-heavy
+    fluency_spec: null
+    schema_exercises: 5
+    metacog: [explanation, transfer, connection]
+
+external_prereqs:
+  - variables and algebraic expressions
+  - solving linear equations in one variable
+  - Cartesian coordinates and plotting points
+  - substitution into expressions
+
+cadence: null
+
+review_policy:
+  spacing: [1, 3, 7, 14]
+
+sessions: []
