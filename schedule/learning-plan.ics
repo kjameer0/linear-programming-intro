@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//learning-plan//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:linear-programming-intro — learning plan
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:linear-programming-intro-session-01@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260607T090000
+DTEND;TZID=America/New_York:20260607T094500
+SUMMARY:Session 01 — orientation (linear-programming-intro)
+DESCRIPTION:Orientation session.\n\nActivities:\n- Read README.md\n- Read goals.md\n- Skim concept-graph.md\n- Bear Hunter node files (titles only)\n- Fill in schedule/logs/session-01.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 01
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-02@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260609T090000
+DTEND;TZID=America/New_York:20260609T094500
+SUMMARY:Session 02 — node-fluency — 01-graphing-a-line (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 01-graphing-a-line.\n\nActivities:\n- Read nodes/01-graphing-a-line.md\n- Work through nodes/01-graphing-a-line/fluency-v1.md\n- Check against fluency-v1-key.md\n- Note miss patterns\n- Fill in schedule/logs/session-02.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 02
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-03@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260611T090000
+DTEND;TZID=America/New_York:20260611T094500
+SUMMARY:Session 03 — node-fluency — 02-linear-inequality-one-var (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 02-linear-inequality-one-var.\n\nActivities:\n- Read nodes/02-linear-inequality-one-var.md\n- Work through nodes/02-linear-inequality-one-var/fluency-v1.md\n- Check against fluency-v1-key.md\n- Note sign-flip errors\n- Fill in schedule/logs/session-03.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 03
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-04@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260614T090000
+DTEND;TZID=America/New_York:20260614T094500
+SUMMARY:Session 04 — node-fluency — 06-solving-systems-2x2 (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 06-solving-systems-2x2 (parallel track).\n\nActivities:\n- Read nodes/06-solving-systems-2x2.md\n- Work through nodes/06-solving-systems-2x2/fluency-v1.md\n- Check against fluency-v1-key.md\n- Try both substitution and elimination\n- Fill in schedule/logs/session-04.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 04
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-05@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260616T090000
+DTEND;TZID=America/New_York:20260616T094500
+SUMMARY:Session 05 — node-schema — 01-graphing-a-line (linear-programming-intro)
+DESCRIPTION:Schema-building for node 01-graphing-a-line.\n\nActivities:\n- Re-read schema section of nodes/01-graphing-a-line.md\n- Work through both schema exercises\n- Attempt three metacog checks\n- Fill in schedule/logs/session-05.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 05
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-06@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260618T090000
+DTEND;TZID=America/New_York:20260618T094500
+SUMMARY:Session 06 — node-schema — 02-linear-inequality-one-var (linear-programming-intro)
+DESCRIPTION:Schema-building for node 02-linear-inequality-one-var.\n\nActivities:\n- Re-read schema section of nodes/02-linear-inequality-one-var.md\n- Work through both schema exercises (derive sign-flip from number line)\n- Attempt three metacog checks\n- Fill in schedule/logs/session-06.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 06
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-07@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260621T090000
+DTEND;TZID=America/New_York:20260621T094500
+SUMMARY:Session 07 — node-schema — 06-solving-systems-2x2 (linear-programming-intro)
+DESCRIPTION:Schema-building for node 06-solving-systems-2x2.\n\nActivities:\n- Re-read schema section of nodes/06-solving-systems-2x2.md\n- Work through all three schema exercises\n- Metacog: explain substitution geometrically\n- Fill in schedule/logs/session-07.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 07
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-08@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260623T090000
+DTEND;TZID=America/New_York:20260623T094500
+SUMMARY:Session 08 — interleaving — 01\,02\,06 (linear-programming-intro)
+DESCRIPTION:Interleaving: graphing lines\, one-var inequalities\, and solving systems.\n\nActivities:\n- Mix 6-8 problems across three nodes\n- Identify which skill applies before solving\n- Fill in schedule/logs/session-08.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 08
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-09@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260625T090000
+DTEND;TZID=America/New_York:20260625T094500
+SUMMARY:Session 09 — review — 01-graphing-a-line (linear-programming-intro)
+DESCRIPTION:Review of node 01-graphing-a-line (review of session 05).\n\nActivities:\n- Graph 5 lines cold without notes\n- Re-attempt metacog connection check\n- Fill in schedule/logs/session-09.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 09
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-10@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260628T090000
+DTEND;TZID=America/New_York:20260628T094500
+SUMMARY:Session 10 — node-fluency — 03-linear-inequality-two-var (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 03-linear-inequality-two-var.\n\nActivities:\n- Read nodes/03-linear-inequality-two-var.md\n- Work through nodes/03-linear-inequality-two-var/fluency-v1.md\n- Check against fluency-v1-key.md\n- Fill in schedule/logs/session-10.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 10
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-11@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260630T090000
+DTEND;TZID=America/New_York:20260630T094500
+SUMMARY:Session 11 — node-schema — 03-linear-inequality-two-var (linear-programming-intro)
+DESCRIPTION:Schema-building for node 03-linear-inequality-two-var.\n\nActivities:\n- Re-read schema section\n- Work through both schema exercises (word problem setup)\n- Attempt three metacog checks\n- Fill in schedule/logs/session-11.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 11
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-12@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260702T090000
+DTEND;TZID=America/New_York:20260702T094500
+SUMMARY:Session 12 — node-fluency — 04-graphing-half-plane (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 04-graphing-half-plane.\n\nActivities:\n- Read nodes/04-graphing-half-plane.md\n- Work through nodes/04-graphing-half-plane/fluency-v1.md\n- Check against fluency-v1-key.md\n- Focus on solid vs dashed and test-point choice\n- Fill in schedule/logs/session-12.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 12
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-13@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260705T090000
+DTEND;TZID=America/New_York:20260705T094500
+SUMMARY:Session 13 — grinde-map — midpoint (linear-programming-intro)
+DESCRIPTION:GRINDE map — midpoint review.\n\nActivities:\n- Redraw concept-graph from memory on blank paper\n- Compare to concept-graph.md\n- Note every missed or misplaced edge\n- Re-read edge rationale for misses\n- Fill in schedule/logs/session-13.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 13
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-14@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260707T090000
+DTEND;TZID=America/New_York:20260707T094500
+SUMMARY:Session 14 — node-schema — 04-graphing-half-plane (linear-programming-intro)
+DESCRIPTION:Schema-building for node 04-graphing-half-plane.\n\nActivities:\n- Re-read schema section\n- Work through all three schema exercises\n- Metacog: walk through 3-step process for a fresh inequality\n- Fill in schedule/logs/session-14.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 14
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-15@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260709T090000
+DTEND;TZID=America/New_York:20260709T094500
+SUMMARY:Session 15 — review — 06-solving-systems-2x2 (linear-programming-intro)
+DESCRIPTION:Review of node 06-solving-systems-2x2 (review of session 07).\n\nActivities:\n- Solve 5 systems cold without notes\n- Re-attempt metacog: explain substitution geometrically\n- Trace connection to corner-points\n- Fill in schedule/logs/session-15.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 15
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-16@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260712T090000
+DTEND;TZID=America/New_York:20260712T094500
+SUMMARY:Session 16 — node-fluency — 05-feasible-region (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 05-feasible-region.\n\nActivities:\n- Read nodes/05-feasible-region.md\n- Work through nodes/05-feasible-region/fluency-v1.md\n- Check against fluency-v1-key.md\n- Fill in schedule/logs/session-16.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 16
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-17@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260714T090000
+DTEND;TZID=America/New_York:20260714T094500
+SUMMARY:Session 17 — node-schema — 05-feasible-region (linear-programming-intro)
+DESCRIPTION:Schema-building for node 05-feasible-region.\n\nActivities:\n- Re-read schema section\n- Work through all three schema exercises\n- Attempt three metacog checks\n- Fill in schedule/logs/session-17.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 17
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-18@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260716T090000
+DTEND;TZID=America/New_York:20260716T094500
+SUMMARY:Session 18 — interleaving — 03\,04\,05 (linear-programming-intro)
+DESCRIPTION:Interleaving: two-var inequalities\, half-planes\, feasible regions.\n\nActivities:\n- Mix 6-8 problems across nodes 03\, 04\, 05\n- Identify which skill applies before solving\n- Bridge problem: test a point\, graph it\, find the region\n- Fill in schedule/logs/session-18.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 18
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-19@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260719T090000
+DTEND;TZID=America/New_York:20260719T094500
+SUMMARY:Session 19 — node-fluency — 07-corner-points (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 07-corner-points.\n\nActivities:\n- Read nodes/07-corner-points.md\n- Work through nodes/07-corner-points/fluency-v1.md\n- Check against fluency-v1-key.md\n- Fill in schedule/logs/session-19.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 19
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-20@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260721T090000
+DTEND;TZID=America/New_York:20260721T094500
+SUMMARY:Session 20 — node-schema — 07-corner-points (linear-programming-intro)
+DESCRIPTION:Schema-building for node 07-corner-points.\n\nActivities:\n- Re-read schema section\n- Work through all three schema exercises (why corners\, spurious intersections\, count)\n- Attempt three metacog checks\n- Fill in schedule/logs/session-20.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 20
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-21@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260723T090000
+DTEND;TZID=America/New_York:20260723T094500
+SUMMARY:Session 21 — node-fluency — 08-objective-function (linear-programming-intro)
+DESCRIPTION:Fluency drill for node 08-objective-function.\n\nActivities:\n- Read nodes/08-objective-function.md\n- Work through nodes/08-objective-function/fluency-v1.md\n- Check against fluency-v1-key.md\n- Fill in schedule/logs/session-21.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 21
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-22@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260726T090000
+DTEND;TZID=America/New_York:20260726T094500
+SUMMARY:Session 22 — node-schema — 08-objective-function (linear-programming-intro)
+DESCRIPTION:Schema-building for node 08-objective-function.\n\nActivities:\n- Re-read schema section\n- Work through both schema exercises (setup from words\, min vs max)\n- Attempt three metacog checks\n- Fill in schedule/logs/session-22.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 22
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-23@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260728T090000
+DTEND;TZID=America/New_York:20260728T094500
+SUMMARY:Session 23 — interleaving — 07\,08 (linear-programming-intro)
+DESCRIPTION:Interleaving: corner points and objective function.\n\nActivities:\n- Mix 5-6 problems across nodes 07 and 08\n- At least 2 problems requiring both skills in sequence\n- Dress rehearsal for session 24\n- Fill in schedule/logs/session-23.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 23
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-24@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260730T090000
+DTEND;TZID=America/New_York:20260730T094500
+SUMMARY:Session 24 — node-schema — 09-optimize-lp (linear-programming-intro)
+DESCRIPTION:Schema-building for node 09-optimize-lp (goal node).\n\nActivities:\n- Read nodes/09-optimize-lp.md algorithm section\n- Work through Problems 1 and 2\n- Attempt Problem 3 or 4 if time allows\n- Fill in schedule/logs/session-24.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 24
+END:VEVENT
+BEGIN:VEVENT
+UID:linear-programming-intro-session-25@learning-plan
+SEQUENCE:0
+DTSTAMP:20260603T120000Z
+DTSTART;TZID=America/New_York:20260802T090000
+DTEND;TZID=America/New_York:20260802T094500
+SUMMARY:Session 25 — final-whole — 09-optimize-lp (linear-programming-intro)
+DESCRIPTION:Final whole: close the loop on the full module.\n\nActivities:\n- Re-read concept-graph.md\n- Restate mastery goal from goals.md in your own words\n- Solve Problem 5 from nodes/09-optimize-lp.md cold (construct your own LP)\n- Attempt three metacog checks for node 09\n- Reflect on what to learn next\n- Fill in schedule/logs/session-25.md\n\nWhen done\, run /learning-plan complete linear-programming-intro 25
+END:VEVENT
+END:VCALENDAR
